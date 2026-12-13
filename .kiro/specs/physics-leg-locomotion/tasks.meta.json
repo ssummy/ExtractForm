@@ -1,0 +1,400 @@
+{
+  "pbtResults": {
+    "7.1 Extend codec property and unit tests for Leg_State": {
+      "status": "passed",
+      "lastRunTimestamp": 1797108456172
+    }
+  },
+  "executionHistory": {
+    "1.1 Create `shared/sim/locomotion.ts` with types, params and helpers": [
+      {
+        "executionId": "db26c3c3-be1d-42cf-a266-7eb483bd7d09",
+        "chatSessionId": "sess_9fe9a788-d2a1-4f32-b260-b012bebf241c",
+        "timestamp": 1797107818927
+      },
+      {
+        "executionId": "db26c3c3-be1d-42cf-a266-7eb483bd7d09",
+        "chatSessionId": "sess_9fe9a788-d2a1-4f32-b260-b012bebf241c",
+        "timestamp": 1797107856193
+      }
+    ],
+    "1. Create the locomotion module foundations": [
+      {
+        "executionId": "db26c3c3-be1d-42cf-a266-7eb483bd7d09",
+        "chatSessionId": "sess_9fe9a788-d2a1-4f32-b260-b012bebf241c",
+        "timestamp": 1797107856252
+      }
+    ],
+    "2.1 Implement `stepLocomotion` in `shared/sim/locomotion.ts`": [
+      {
+        "executionId": "6a0cb3ba-0501-45d0-b555-fd62767e206a",
+        "chatSessionId": "sess_9fe9a788-d2a1-4f32-b260-b012bebf241c",
+        "timestamp": 1797107914077
+      },
+      {
+        "executionId": "6a0cb3ba-0501-45d0-b555-fd62767e206a",
+        "chatSessionId": "sess_9fe9a788-d2a1-4f32-b260-b012bebf241c",
+        "timestamp": 1797108083103
+      }
+    ],
+    "2. Implement `stepLocomotion`": [
+      {
+        "executionId": "6a0cb3ba-0501-45d0-b555-fd62767e206a",
+        "chatSessionId": "sess_9fe9a788-d2a1-4f32-b260-b012bebf241c",
+        "timestamp": 1797108083178
+      }
+    ],
+    "3.1 Extend `shared/sim/state.ts`": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250508
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108254001
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108326112
+      }
+    ],
+    "4.1 Update `shared/sim/physics.ts`": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250554
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108327989
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108355054
+      }
+    ],
+    "4.2 Update `respawn` in `shared/sim/step.ts`": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250601
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108357033
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108389411
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250645
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108391354
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108413331
+      }
+    ],
+    "6.1 Update `client/render.ts`": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250690
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108415582
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108471023
+      }
+    ],
+    "7.1 Extend codec property and unit tests for Leg_State": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250733
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108416381
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108471900
+      }
+    ],
+    "8.1 Add benchmark and allocation tests": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250778
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108417009
+      },
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108473079
+      },
+      {
+        "executionId": "cace9951-28fc-44cf-bb04-667dc70993f1",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108835733
+      },
+      {
+        "executionId": "cace9951-28fc-44cf-bb04-667dc70993f1",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108941352
+      }
+    ],
+    "9. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108250860
+      },
+      {
+        "executionId": "cace9951-28fc-44cf-bb04-667dc70993f1",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108943852
+      },
+      {
+        "executionId": "cace9951-28fc-44cf-bb04-667dc70993f1",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108969484
+      }
+    ],
+    "3. Add Leg_State to `Character` and the serialized format": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108326166
+      }
+    ],
+    "4. Integrate locomotion into the simulation step": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108389457
+      }
+    ],
+    "6. Render Legs and Feet": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108471122
+      }
+    ],
+    "7. Verify codec compatibility": [
+      {
+        "executionId": "bc99ed2b-b8d7-48e3-97a4-fc6e51a0305b",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108472047
+      }
+    ],
+    "8. Performance and allocation checks": [
+      {
+        "executionId": "cace9951-28fc-44cf-bb04-667dc70993f1",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797108941423
+      }
+    ],
+    "10.1 Extend `shared/sim/locomotion.ts`": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057215
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110068473
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110126032
+      }
+    ],
+    "11.1 Update `shared/sim/physics.ts` for the vertical Support_Force": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057335
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110128892
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110164866
+      }
+    ],
+    "11.2 Add the Foot_Contact pass to `collideStatic`": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057401
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110168186
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110353547
+      }
+    ],
+    "12.1 Update spawn code paths": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057462
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110168679
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110355038
+      }
+    ],
+    "13.1 Update existing tests that assume the body rests on the ground": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057523
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110357734
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110776446
+      }
+    ],
+    "14.1 Verify rendering of Legs at the new height in `client/render.ts`": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057589
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110779629
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110828292
+      }
+    ],
+    "14.2 Extend the 50-Character benchmark in `shared/sim/locomotion.perf.test.ts`": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057674
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110834234
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110878461
+      }
+    ],
+    "15. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110057739
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110881053
+      },
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110905192
+      }
+    ],
+    "10. Add suspension parameters and helpers (Requirement 13)": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110126080
+      }
+    ],
+    "11. Wire the suspension into the physics step": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110354080
+      }
+    ],
+    "12. Spawn and respawn at Ride_Height": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110355092
+      }
+    ],
+    "13. Update existing tests and tune defaults": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110776565
+      }
+    ],
+    "14. Renderer and performance checks for the suspension": [
+      {
+        "executionId": "4f155dbe-ab11-4d80-9d21-6eb8c2d581e8",
+        "chatSessionId": "sess_36b20758-0d1f-49ac-b656-262767723ffa",
+        "timestamp": 1797110878522
+      }
+    ]
+  }
+}

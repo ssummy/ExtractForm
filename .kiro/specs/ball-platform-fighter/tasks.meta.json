@@ -1,0 +1,527 @@
+{
+  "pbtResults": {
+    "2.3 Write property test for message serialization round trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100231513
+    },
+    "2.4 Write property test for malformed message rejection in the parser": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100371098
+    },
+    "3.2 Write property test for simulation state serialization round trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1797100818126
+    },
+    "4.2 Write property test for spawn separation": {
+      "status": "passed",
+      "lastRunTimestamp": 1797102418459
+    },
+    "4.3 Write property test for blast boundary elimination": {
+      "status": "passed",
+      "lastRunTimestamp": 1797102471442
+    }
+  },
+  "executionHistory": {
+    "1. Set up project structure and tooling": [
+      {
+        "executionId": "3c66ce62-c6f0-496f-9e68-ea56e68c7454",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797053143760
+      },
+      {
+        "executionId": "3c66ce62-c6f0-496f-9e68-ea56e68c7454",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797053235768
+      }
+    ],
+    "2.1 Implement Q16.16 fixed-point math in `shared/fixed.ts`": [
+      {
+        "executionId": "66a44c33-11c5-4786-b033-12632bb94a3a",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797053402151
+      },
+      {
+        "executionId": "66a44c33-11c5-4786-b033-12632bb94a3a",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797054075913
+      }
+    ],
+    "2.2 Implement the message codec in `shared/codec.ts`": [
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055605042
+      },
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055787584
+      }
+    ],
+    "3.1 Implement `SimState`, `Character`, `InputFrame`, `serialize`, `deserialize`, and `checksum`": [
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055605773
+      },
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055786785
+      }
+    ],
+    "4.1 Implement `shared/sim/stage.ts`": [
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055606315
+      },
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055788071
+      }
+    ],
+    "3. Implement simulation state model": [
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055786833
+      }
+    ],
+    "2. Implement fixed-point math and the message codec": [
+      {
+        "executionId": "6a695158-6545-4fa3-b882-3ab4d4a321e0",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797055787633
+      }
+    ],
+    "4.4 Implement `shared/sim/physics.ts`": [
+      {
+        "executionId": "be9ebc66-e62b-4ba4-9887-43d54377849b",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056169855
+      },
+      {
+        "executionId": "be9ebc66-e62b-4ba4-9887-43d54377849b",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056363442
+      }
+    ],
+    "4. Implement stage and physics": [
+      {
+        "executionId": "be9ebc66-e62b-4ba4-9887-43d54377849b",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056363504
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "e1088a80-7b73-459e-90d2-75a5a40bc950",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056493525
+      },
+      {
+        "executionId": "e1088a80-7b73-459e-90d2-75a5a40bc950",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056526916
+      }
+    ],
+    "6.1 Implement attacks and hit resolution in `shared/sim/combat.ts`": [
+      {
+        "executionId": "ccaebae4-766a-4b74-9083-db15ad10bc9a",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056600902
+      },
+      {
+        "executionId": "ccaebae4-766a-4b74-9083-db15ad10bc9a",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797056688568
+      }
+    ],
+    "6.2 Add combo, juggle, and bounce handling to the combat system": [
+      {
+        "executionId": "52f6a1ac-2b83-456a-a7e3-2b9b40246c8d",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797057601998
+      },
+      {
+        "executionId": "52f6a1ac-2b83-456a-a7e3-2b9b40246c8d",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797057679813
+      }
+    ],
+    "6.3 Add balance and knockdown handling to the combat system": [
+      {
+        "executionId": "d0f3def6-ee15-4823-bd42-cc21a33018dd",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797057924233
+      },
+      {
+        "executionId": "d0f3def6-ee15-4823-bd42-cc21a33018dd",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797057991442
+      }
+    ],
+    "6.4 Implement the pure `step(state, inputs, cfg)` function": [
+      {
+        "executionId": "972cffff-027d-44f7-a30a-d761edf66d71",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059224078
+      },
+      {
+        "executionId": "972cffff-027d-44f7-a30a-d761edf66d71",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059283220
+      }
+    ],
+    "6. Implement combat, balance, and the step function": [
+      {
+        "executionId": "972cffff-027d-44f7-a30a-d761edf66d71",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059283268
+      }
+    ],
+    "7. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "011c4219-e0ae-465f-813e-2464cd2b8ea4",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059438758
+      },
+      {
+        "executionId": "011c4219-e0ae-465f-813e-2464cd2b8ea4",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059506425
+      }
+    ],
+    "8.1 Implement `client/input.ts`": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059548561
+      },
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059652991
+      }
+    ],
+    "9.1 Implement `client/rollback.ts`": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059549364
+      },
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059652490
+      }
+    ],
+    "9.4 Implement `shared/zone.ts` (`ZoneClassifier`)": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059550144
+      },
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059651707
+      }
+    ],
+    "9.6 Implement `client/interpolator.ts` (`SnapshotInterpolator`)": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059550944
+      },
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059654886
+      }
+    ],
+    "9.8 Implement `client/session.ts` (`ChecksumReporter` and `ConnectionMonitor`)": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059551541
+      },
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059654097
+      }
+    ],
+    "8. Implement the client Input_Manager": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059653036
+      }
+    ],
+    "9. Implement client netcode": [
+      {
+        "executionId": "d7df0080-aeb3-4c29-a7ff-68e052c566ce",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797059654931
+      }
+    ],
+    "10.1 Implement `server/gateway.ts`": [
+      {
+        "executionId": "e7145f80-f88b-4785-af51-6dcf5cb1b422",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060083073
+      },
+      {
+        "executionId": "e7145f80-f88b-4785-af51-6dcf5cb1b422",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060301366
+      }
+    ],
+    "10.4 Implement `server/match.ts` (Match Manager)": [
+      {
+        "executionId": "e7145f80-f88b-4785-af51-6dcf5cb1b422",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060083560
+      },
+      {
+        "executionId": "e7145f80-f88b-4785-af51-6dcf5cb1b422",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060300574
+      },
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060790945
+      },
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060948810
+      }
+    ],
+    "10.7 Implement `server/relay.ts` (Relay with Interest Filter)": [
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060791680
+      },
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060949629
+      }
+    ],
+    "10.10 Implement `server/arbiter.ts` (Authoritative Sim and Checksum Arbiter)": [
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060792518
+      },
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060950704
+      },
+      {
+        "executionId": "29ee6d55-ce0e-4116-bf13-9a6956bb0331",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797095623323
+      },
+      {
+        "executionId": "29ee6d55-ce0e-4116-bf13-9a6956bb0331",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797095692216
+      }
+    ],
+    "10. Implement the Match_Server": [
+      {
+        "executionId": "9818177a-bb08-41ec-93a3-806c6aca4b98",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797060950795
+      }
+    ],
+    "11. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "676fb936-23d8-4b27-bba9-cc1e6acfbe74",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096183049
+      },
+      {
+        "executionId": "676fb936-23d8-4b27-bba9-cc1e6acfbe74",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096212196
+      }
+    ],
+    "12.1 Implement `client/compat.ts`": [
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096256040
+      },
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096308080
+      }
+    ],
+    "12.2 Implement `client/render.ts`": [
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096257132
+      },
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096308875
+      }
+    ],
+    "12.3 Implement `client/hud.ts`": [
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096257625
+      },
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096309673
+      }
+    ],
+    "12. Implement rendering, camera, and HUD": [
+      {
+        "executionId": "0459ee91-2b49-491b-acdf-71891e3deaee",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096309741
+      }
+    ],
+    "13.1 Wire the client application in `client/main.ts`": [
+      {
+        "executionId": "eef5cbe3-4702-4365-8356-b42d9f597754",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096713456
+      },
+      {
+        "executionId": "eef5cbe3-4702-4365-8356-b42d9f597754",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096870461
+      }
+    ],
+    "13.2 Wire the server entry point in `server/main.ts`": [
+      {
+        "executionId": "eef5cbe3-4702-4365-8356-b42d9f597754",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096714180
+      },
+      {
+        "executionId": "eef5cbe3-4702-4365-8356-b42d9f597754",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096871235
+      },
+      {
+        "executionId": "08608b5f-9192-4d3e-9d17-6e23cabc9f0b",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797098568904
+      },
+      {
+        "executionId": "08608b5f-9192-4d3e-9d17-6e23cabc9f0b",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797098613017
+      }
+    ],
+    "13. Integration and wiring": [
+      {
+        "executionId": "eef5cbe3-4702-4365-8356-b42d9f597754",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797096871288
+      }
+    ],
+    "14. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "215f1e74-807a-482c-968b-6fbbba833f50",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797099716045
+      },
+      {
+        "executionId": "215f1e74-807a-482c-968b-6fbbba833f50",
+        "chatSessionId": "sess_25d98544-19fc-49c0-8ee6-4e0bbc214867",
+        "timestamp": 1797099741925
+      }
+    ],
+    "2.3 Write property test for message serialization round trip": [
+      {
+        "executionId": "61eca957-32e1-44e8-8963-a440a03ef7ed",
+        "chatSessionId": "sess_7cb37bb1-e4bf-4842-99d1-32c9a388b054",
+        "timestamp": 1797100088664
+      },
+      {
+        "executionId": "f3f3738f-5586-4044-aace-8ea4f41fd3e2",
+        "chatSessionId": "sess_7cb37bb1-e4bf-4842-99d1-32c9a388b054",
+        "timestamp": 1797100235599
+      }
+    ],
+    "2.4 Write property test for malformed message rejection in the parser": [
+      {
+        "executionId": "e563a685-1201-4372-8f32-4029cd8e6fee",
+        "chatSessionId": "sess_fd2a1f0f-49f0-443f-9cf5-29b50580f9dd",
+        "timestamp": 1797100285931
+      },
+      {
+        "executionId": "e563a685-1201-4372-8f32-4029cd8e6fee",
+        "chatSessionId": "sess_fd2a1f0f-49f0-443f-9cf5-29b50580f9dd",
+        "timestamp": 1797100377083
+      }
+    ],
+    "3.2 Write property test for simulation state serialization round trip": [
+      {
+        "executionId": "4134fdbb-adfe-48f7-9b95-aa43b1b1e93c",
+        "chatSessionId": "sess_5bcf5466-00f8-4d57-9aee-a7aea37e4166",
+        "timestamp": 1797100409928
+      },
+      {
+        "executionId": "4134fdbb-adfe-48f7-9b95-aa43b1b1e93c",
+        "chatSessionId": "sess_5bcf5466-00f8-4d57-9aee-a7aea37e4166",
+        "timestamp": 1797100823889
+      }
+    ],
+    "4.2 Write property test for spawn separation": [
+      {
+        "executionId": "cd9dad78-8eb7-40e6-84b9-0e35a542f2ff",
+        "chatSessionId": "sess_7980a442-f9e1-4b80-bd49-8871ccdb326a",
+        "timestamp": 1797102391142
+      },
+      {
+        "executionId": "cd9dad78-8eb7-40e6-84b9-0e35a542f2ff",
+        "chatSessionId": "sess_7980a442-f9e1-4b80-bd49-8871ccdb326a",
+        "timestamp": 1797102423776
+      }
+    ],
+    "4.3 Write property test for blast boundary elimination": [
+      {
+        "executionId": "8d7c3f5f-5ccd-4071-937f-452c89193889",
+        "chatSessionId": "sess_934cc26f-c4e9-4a5b-a03f-a2d64155faf3",
+        "timestamp": 1797102441302
+      },
+      {
+        "executionId": "8d7c3f5f-5ccd-4071-937f-452c89193889",
+        "chatSessionId": "sess_934cc26f-c4e9-4a5b-a03f-a2d64155faf3",
+        "timestamp": 1797102477041
+      }
+    ],
+    "4.9 Write property test for one-way platforms": [
+      {
+        "executionId": "18b5d66e-f937-451d-800a-c972567673d2",
+        "chatSessionId": "sess_d408b313-8197-426e-ba34-f899d4861e42",
+        "timestamp": 1797102507567
+      },
+      {
+        "executionId": "18b5d66e-f937-451d-800a-c972567673d2",
+        "chatSessionId": "sess_d408b313-8197-426e-ba34-f899d4861e42",
+        "timestamp": 1797102549743
+      }
+    ]
+  }
+}

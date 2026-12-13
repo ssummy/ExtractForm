@@ -1,0 +1,19 @@
+{
+  "name": "@bpf/client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "bundle": "vite build",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest --run --passWithNoTests"
+  },
+  "dependencies": {
+    "@bpf/shared": "*"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

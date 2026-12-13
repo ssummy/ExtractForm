@@ -1,0 +1,17 @@
+{
+  "name": "ball-platform-fighter",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["shared", "client", "server"],
+  "scripts": {
+    "dev": "npm run dev -w @bpf/server",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "fast-check": "^3.23.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

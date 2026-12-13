@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ball Platform Fighter</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #111; color: #fff; font-family: sans-serif; }
+      #game { display: block; width: 100vw; height: 100vh; }
+      #app { position: absolute; top: 40%; left: 0; right: 0; text-align: center; }
+      #menu, #select { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; background: rgba(0, 0, 0, 0.6); }
+      #menu[hidden], #select[hidden] { display: none; }
+      .menu-btn {
+        width: 320px; padding: 18px 0; border: 3px solid #fff; background: #222; color: #fff;
+        font: bold 28px sans-serif; cursor: pointer;
+        transform: skewX(-20deg); /* parallelogram */
+        transition: background 0.1s, color 0.1s;
+      }
+      .menu-btn > span { display: inline-block; transform: skewX(20deg); /* keep the label upright */ }
+      .menu-btn:hover, .menu-btn:focus-visible { background: #4af; color: #111; outline: none; }
+      #select h1 { margin: 0; font-size: 36px; }
+      #chars { display: flex; gap: 24px; }
+      .char-card {
+        width: 160px; padding: 16px 0; border: 3px solid #888; background: #222; color: #fff;
+        font: bold 20px sans-serif; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px;
+      }
+      .char-card:hover, .char-card:focus-visible { border-color: #fff; outline: none; }
+      .char-card[aria-checked="true"] { border-color: #4af; background: #234; }
+      #notice { position: absolute; bottom: 12px; left: 12px; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="app"></div>
+    <div id="menu" hidden>
+      <button id="menu-play" class="menu-btn" type="button"><span>Play!</span></button>
+      <button id="menu-training" class="menu-btn" type="button"><span>Training Mode</span></button>
+    </div>
+    <div id="select" class="overlay" hidden>
+      <h1>Select Character</h1>
+      <div id="chars" role="radiogroup" aria-label="Character"></div>
+      <button id="select-confirm" class="menu-btn" type="button"><span>Start</span></button>
+    </div>
+    <div id="notice"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
